@@ -8,7 +8,7 @@ function OfficerGallery(props) {
 
     const officerCards = officerData.map((officer, i) => {
         return (
-            <Col className="my-2">
+            <Col className="my-2" key={i}>
                 <OfficerCard
                     officerName={officer.name}
                     officerRole={officer.role}

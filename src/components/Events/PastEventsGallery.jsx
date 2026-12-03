@@ -25,6 +25,7 @@ function PastEventsGallery(props) {
   const filteredEvents = sortEvents.map((event) => {
     return (
       <PastEventsCard
+        key={`${event.title}-${event.date}-${event.year}`}
         title={event.title.toUpperCase()}
         date={(event.date + ", " + event.year).toUpperCase()}
         text={event.text}

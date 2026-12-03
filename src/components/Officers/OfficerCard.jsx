@@ -31,8 +31,8 @@ function OfficerCard(props) {
           height: "450px",
           color: "white",
           margin: "auto",
-          "border-radius": "0.3rem",
-          "object-fit": "cover",
+          borderRadius: "0.3rem",
+          objectFit: "cover",
           border: "none",
         }}
       >
@@ -45,18 +45,18 @@ function OfficerCard(props) {
             // height: "300px",
             width: "300px",
             height: "400px",
-            "border-radius": "0.3rem",
-            "object-fit": "cover",
+            borderRadius: "0.3rem",
+            objectFit: "cover",
           }}
         />
         <Card.Body>
           <Card.Title
             className="officer-intro"
             style={{
-              "font-size": "1.2rem",
-              "font-weight": "600",
+              fontSize: "1.2rem",
+              fontWeight: "600",
               color: "black",
-              "text-align": "center",
+              textAlign: "center",
             }}
           >
             {officerName}
@@ -64,16 +64,16 @@ function OfficerCard(props) {
           <Card.Title
             className="officer-role"
             style={{
-              "font-size": ".8rem",
+              fontSize: ".8rem",
               color: "black",
-              "text-align": "center",
+              textAlign: "center",
             }}
           >
             {officerRole}
           </Card.Title>
           <Card.Subtitle
             className="officer-major"
-            style={{ "font-size": "calc(0.2vw + 6px)" }}
+            style={{ fontSize: "calc(0.2vw + 6px)" }}
           >
             {officerMajor}
           </Card.Subtitle>
@@ -84,7 +84,7 @@ function OfficerCard(props) {
         show={showModal}
         onHide={() => setShowModal(false)}
         aria-labelledby="contained-modal-title-vcenter"
-        style={{ "border-radius": "0.5rem" }}
+        style={{ borderRadius: "0.5rem" }}
         className="mx-auto px-3 md:px-0"
         centered
       >
@@ -102,7 +102,7 @@ function OfficerCard(props) {
                 <div
                   className=""
                   style={{
-                    "text-align": "center",
+                    textAlign: "center",
                     "justify-content": "center",
                     display: "flex",
                   }}
@@ -112,7 +112,7 @@ function OfficerCard(props) {
                     style={{
                       height: "400px",
                       width: "350px",
-                      "object-fit": "cover",
+                      objectFit: "cover",
                     }}
                     alt="officer portrait"
                   />
@@ -123,8 +123,8 @@ function OfficerCard(props) {
                   <h1
                     className="mt-3 mb-0 text-center"
                     style={{
-                      "font-size": "calc(1.2vw + 16px)",
-                      "font-weight": "600",
+                      fontSize: "calc(1.2vw + 16px)",
+                      fontWeight: "600",
                       "letter-spacing": "1px",
                     }}
                   >

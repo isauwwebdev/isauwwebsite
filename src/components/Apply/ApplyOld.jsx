@@ -10,7 +10,7 @@ import PositionDescriptions from "./PositionDescriptionsOld";
 // import { addDoc, collection } from "firebase/firestore";
 import { storage } from "../../firebase";
 import { getDownloadURL, ref, uploadBytes } from "firebase/storage";
-import { Link } from "react-router-dom/cjs/react-router-dom";
+import { Link } from "react-router-dom";
 
 function ApplyOld() {
   const standingOptions = useMemo(
@@ -378,7 +378,7 @@ function ApplyOld() {
                       <Col xs={7} sm={6} md={5} lg={4}>
                         <label
                           id="fakeResume"
-                          class="btn"
+                          className="btn"
                           for="resume"
                           style={{
                             fontSize: "14px",

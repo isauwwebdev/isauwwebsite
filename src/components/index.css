@@ -1,7 +1,7 @@
 /* ./src/index.css */
-@import "tailwindcss/base";
-@import "tailwindcss/components";
-@import "tailwindcss/utilities";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 .tick {
   stroke-dasharray: 17;

@@ -1,0 +1,38 @@
+{
+    "essentialDocuments" : {
+        "title": "Essential Documents",
+        "imageSrc": "/resourcehub/essentialDocumentsHeader.png",
+        "location" : "Northgate",
+        "content" : ""
+    },
+    "checklistSummary" : {
+        "title" : "Checklist Summary",
+        "imageSrc" : "/resourcehub/checklistSummaryHeader.png",
+        "location" : "N/A",
+        "content" : "N/A"
+    },
+    "campus-study" : {
+        "title" : "Campus Orientation & Study Essentials",
+        "imageSrc" : "/resourcehub/campusStudyHeader.png",
+        "location" : "Ravenna",
+        "content" : ""
+    },
+    "social" : {
+        "title" : "Social & Academic Integration",
+        "imageSrc" : "/resourcehub/socialHeader.png",
+        "location" : "Downtown Seattle",
+        "content" : ""
+    },
+    "settling" : {
+        "title" : "Settling In",
+        "imageSrc" : "/resourcehub/settlingHeader.png",
+        "location" : "U-district",
+        "content" : ""
+    },
+    "work" : {
+        "title" : "On-Campus Work Opportunities",
+        "imageSrc" : "/resourcehub/workHeader.png",
+        "location" : "South Seattle",
+        "content" : ""
+    }
+}

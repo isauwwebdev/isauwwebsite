@@ -113,7 +113,7 @@ function StudentPerformerItem(props) {
           <h2 className="student-performer-name my-auto">{student.name}</h2>
         </Col>
         <Col className="col-4">
-          <h3 style={{"text-align":"right"}} className="student-performer-details my-auto">{student.type + "\t|\t" + student.time}</h3>
+          <h3 style={{textAlign:"right"}} className="student-performer-details my-auto">{student.type + "\t|\t" + student.time}</h3>
         </Col>
       </Row>
     </Col>

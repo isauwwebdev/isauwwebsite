@@ -17,8 +17,8 @@ function Home(props) {
       <div>
         <div className="navbar-overlay" style={{ height: "100vh" }}>
           <video
-            playsinline="playsinline"
-            autoplay="autoplay"
+            playsInline
+            autoPlay
             muted
             loop
             style={{
@@ -98,7 +98,7 @@ function Home(props) {
 
         <a type="button" className="btn btn-home" href="./Shop">
           <div className="flex items-center justify-center">
-            <IoBagHandleOutline class="btn-home-icon" />
+            <IoBagHandleOutline className="btn-home-icon" />
             <span> EXPLORE</span>
           </div>
         </a>
