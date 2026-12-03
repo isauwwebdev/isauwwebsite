@@ -1,73 +1,67 @@
 {
   "name": "isauw-website",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
   "dependencies": {
     "@emotion/react": "^11.13.3",
     "@emotion/styled": "^11.13.0",
     "@headlessui/react": "^2.2.0",
     "@heroicons/react": "^2.2.0",
-    "@testing-library/jest-dom": "^5.14.1",
-    "@testing-library/react": "^11.2.7",
-    "@testing-library/user-event": "^12.8.3",
+    "@material-tailwind/react": "^2.1.10",
+    "@motionone/utils": "^10.18.0",
     "@vercel/edge-config": "^1.4.0",
+    "@vis.gl/react-google-maps": "^1.5.1",
     "ajv": "^8.17.1",
     "ajv-keywords": "^5.1.0",
     "aos": "^2.3.4",
-    "autoprefixer": "^10.4.20",
     "axios": "^0.24.0",
     "bootstrap": "^5.3.3",
+    "classnames": "^2.5.1",
+    "embla-carousel": "^8.0.2",
+    "embla-carousel-autoplay": "^8.0.2",
+    "embla-carousel-react": "^8.0.2",
     "firebase": "^10.14.1",
     "firebase-admin": "^12.7.0",
-    "framer-motion": "^11.18.2",
+    "framer-motion": "^12.9.4",
     "googleapis": "^107.0.0",
     "jquery": "^3.6.1",
     "json-2-csv": "^5.5.5",
     "json2csv": "^6.0.0-alpha.2",
     "moment": "^2.29.1",
+    "next": "^15.5.0",
     "nodemailer": "^6.4.14",
-    "postcss": "^8.4.42",
-    "react": "^18.3.1",
-    "react-bootstrap": "^2.0.0-beta.6",
+    "react": "^19.1.0",
+    "react-bootstrap": "^2.10.10",
     "react-countdown": "^2.3.2",
-    "react-dom": "^18.3.1",
+    "react-dom": "^19.1.0",
     "react-hook-form": "^7.53.0",
-    "react-icons": "^4.3.1",
+    "react-icons": "^5.5.0",
     "react-moment": "^1.1.1",
     "react-phone-number-input": "^3.4.5",
-    "react-router-dom": "^5.3.0",
-    "react-scripts": "^5.0.1",
+    "react-router-dom": "^5.3.4",
     "react-slick": "^0.29.0",
     "slick-carousel": "^1.8.1",
-    "tailwindcss": "^3.4.10",
     "yup": "^0.32.11"
   },
-  "scripts": {
-    "start": "react-scripts start",
-    "build": "CI=false react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
-  },
   "devDependencies": {
-    "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
-    "daisyui": "^4.12.10"
+    "@types/aos": "^3.0.7",
+    "@types/materialize-css": "^1.0.14",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "autoprefixer": "^10.4.20",
+    "daisyui": "^4.12.10",
+    "eslint": "^9",
+    "eslint-config-next": "^15.5.0",
+    "postcss": "^8.4.42",
+    "tailwindcss": "^3.4.10",
+    "tailwindcss-animated": "^1.0.1",
+    "typescript": "^5"
   }
 }

@@ -676,6 +676,39 @@ p {
   transform: none !important;
 }
 
+.navDisabled,
+.navDisabled:hover {
+  color: rgba(255, 255, 255, 0.45);
+  cursor: not-allowed;
+  user-select: none;
+}
+
+.navDisabled::after {
+  opacity: 0;
+}
+
+.navDisabledLabel {
+  position: relative;
+  display: inline-block;
+}
+
+.navDisabledCaption {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-top: 2px;
+  white-space: nowrap;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.navOpen .navDisabledCaption {
+  font-size: 12px;
+}
+
 /* Apply button: same text styling as other nav links, on a red pill */
 .navApply::after {
   display: none;

@@ -101,8 +101,8 @@ function Officers() {
           style={{
             width: "fit-content",
             borderRight: "1px solid rgba(0,0,0,.125)",
-            "font-size": "calc(10px + 0.4vw)",
-            "white-space": "nowrap",
+            fontSize: "calc(10px + 0.4vw)",
+            whiteSpace: "nowrap",
           }}
           value="All"
         >
@@ -116,8 +116,8 @@ function Officers() {
           style={{
             width: "fit-content",
             borderRight: "1px solid rgba(0,0,0,.125)",
-            "font-size": "calc(10px + 0.4vw)",
-            "white-space": "nowrap",
+            fontSize: "calc(10px + 0.4vw)",
+            whiteSpace: "nowrap",
           }}
           value="Primaries"
         >
@@ -131,8 +131,8 @@ function Officers() {
           style={{
             width: "fit-content",
             borderRight: "1px solid rgba(0,0,0,.125)",
-            "font-size": "calc(10px + 0.4vw)",
-            "white-space": "nowrap",
+            fontSize: "calc(10px + 0.4vw)",
+            whiteSpace: "nowrap",
           }}
           value="Finance"
         >
@@ -146,8 +146,8 @@ function Officers() {
           style={{
             width: "fit-content",
             borderRight: "1px solid rgba(0,0,0,.125)",
-            "font-size": "calc(10px + 0.4vw)",
-            "white-space": "nowrap",
+            fontSize: "calc(10px + 0.4vw)",
+            whiteSpace: "nowrap",
           }}
           value="Operations"
         >
@@ -161,8 +161,8 @@ function Officers() {
           style={{
             width: "fit-content",
             borderRight: "1px solid rgba(0,0,0,.125)",
-            "font-size": "calc(10px + 0.4vw)",
-            "white-space": "nowrap",
+            fontSize: "calc(10px + 0.4vw)",
+            whiteSpace: "nowrap",
           }}
           value="Communications & Outreach"
         >

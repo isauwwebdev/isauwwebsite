@@ -27,3 +27,9 @@ yarn-error.log*
 
 .serviceAccountKey.json
 .env*.local
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo

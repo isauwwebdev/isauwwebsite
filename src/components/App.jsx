@@ -48,7 +48,7 @@ function App() {
     let keratonY = window.scrollY;
 
     // 'load' event listener to hide the preloader once the main content is loaded
-    window.addEventListener("load", () => {
+    const handleLoad = () => {
       document.getElementById("preloader").style.display = "none";
       if (currentPage.includes("keraton")) {
         setKeratonPage(true);
@@ -56,7 +56,12 @@ function App() {
         setKeratonPage(false);
       }
       setCurrentPage(window.location.pathname.substring(1));
-    });
+    };
+    if (document.readyState === "complete") {
+      handleLoad();
+    } else {
+      window.addEventListener("load", handleLoad);
+    }
 
     // update window size
     window.addEventListener("resize", () => {
@@ -156,7 +161,7 @@ function App() {
           >
             <Container className="navContainer">
               {/* ISAUW Brand */}
-              <Navbar.Brand href="#home">
+              <Navbar.Brand as="div">
                 <Link to="/">
                   {keratonPage ? (
                     <img
@@ -236,18 +241,18 @@ function App() {
                   </NavLink>
                   {/*<NavLink to="/about" className={`navLink navLink-fade-up`} exact activeClassName="navLinkActive" onClick={() => {setExpanded(false); setKeratonPage(false)}}>About</NavLink>*/}
                   {/* <NavLink to="/shop" className={`navLink navLink-fade-up`} exact activeClassName="navLinkActive" onClick={() => { setExpanded(false); setKeratonPage(false) }}>Shop</NavLink> */}
-                  <NavLink
-                    to="/keraton"
-                    className={`navLink navLink-fade-up`}
-                    exact
-                    activeClassName="navLinkActive"
-                    onClick={() => {
-                      setExpanded(false);
-                      setKeratonPage(true);
-                    }}
+                  <span
+                    className="navLink navDisabled"
+                    aria-disabled="true"
+                    title="Under construction"
                   >
-                    Keraton
-                  </NavLink>
+                    <span className="navDisabledLabel">
+                      Keraton
+                      <span className="navDisabledCaption">
+                        Under construction
+                      </span>
+                    </span>
+                  </span>
                   {/* <NavLink
                     to="/apply"
                     className={`navLink navLink-fade-up`}
@@ -303,13 +308,6 @@ function App() {
           })}
           {/* <Route path="/about" component={About} /> */}
           {/* <Route path="/shop" component={Shop} /> */}
-          <Route
-            path="/keraton"
-            component={() => {
-              window.location.href = "https://keraton.vercel.app/";
-              return null;
-            }}
-          />
           <Route path="/team" component={Officers} />
           <Route path="/apply-old" component={ApplyOld} />
           <Route path="/apply" component={Apply} />
@@ -322,15 +320,15 @@ function App() {
         {/* Bootstrap JS */}
         <script
           src="https://unpkg.com/react/umd/react.production.min.js"
-          crossOrigin
+          crossOrigin="anonymous"
         ></script>
         <script
           src="https://unpkg.com/react-dom/umd/react-dom.production.min.js"
-          crossOrigin
+          crossOrigin="anonymous"
         ></script>
         <script
           src="https://unpkg.com/react-bootstrap@next/dist/react-bootstrap.min.js"
-          crossOrigin
+          crossOrigin="anonymous"
         ></script>
       </div>
     </BrowserRouter>

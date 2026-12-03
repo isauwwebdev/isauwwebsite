@@ -109,10 +109,11 @@ function PositionDescriptions() {
 
     console.log(bulletArr);
 
-    return bulletArr.map((bullet) => {
+    return bulletArr.map((bullet, i) => {
       console.log(bullet);
       return (
         <li
+          key={i}
           style={{
             color: "#747373",
             fontWeight: "300",

@@ -109,7 +109,7 @@ function PastEventsSearch() {
                 style={{ margin: "0" }}
                 onClick={handleClick}
               >
-                <i class="fas fa-search"></i>
+                <i className="fas fa-search"></i>
               </span>
             </form>
           </Col>

@@ -1,0 +1,64 @@
+[
+  {
+    "name": "Coffeeholic",
+    "img" : "/keraton/images/coffeeholic.png",
+    "menu": [
+      {
+        "item": "Purple Haze",
+        "price": 7,
+        "img": "/keraton/images/coffeeholic.png"
+      },
+      {
+        "item": "Thai Green Tea",
+        "price": 7,
+        "img": "/keraton/images/coffeeholic.png"
+      },
+      {
+        "item": "Coffeeholic Dream",
+        "price": 7,
+        "img": "/keraton/images/coffeeholic.png"
+      },
+      {
+        "item": "Pandan Cold Foam Ca Phe Sua Da",
+        "price": 7,
+        "img": "/keraton/images/coffeeholic.png"
+      },
+      {
+        "item": "Dark Night",
+        "price": 7,
+        "img": "/keraton/images/coffeeholic.png"
+      },
+      {
+        "item": "Berry Galaxy Refresher",
+        "price": 7,
+        "img": "/keraton/images/coffeeholic.png"
+      }
+    ]
+  },
+  {
+    "name": "Rain Cafe",
+    "img" : "/keraton/images/coffeeholic.png",
+    "menu": [
+      {
+        "item": "Tiger Milk Tea",
+        "price": 7.50,
+        "img": "/keraton/images/coffeeholic.png"
+      },
+      {
+        "item": "Rain Black Milk Tea",
+        "price": 5.50,
+        "img": ""
+      },
+      {
+        "item": "Taro Milk Tea",
+        "price": 6,
+        "img": ""
+      },
+      {
+        "item": "Avocado Smoothie",
+        "price": 8.50,
+        "img": ""
+      }
+    ]
+  }
+]

@@ -17,7 +17,7 @@ import {
 function Keraton() {
   return (
     <div>
-      <Link to={{ pathname: "https://keraton.vercel.app/" }} target="_blank">Click to open (new tab)</Link>
+      <Link to={{ pathname: "/keraton" }} target="_blank">Click to open (new tab)</Link>
     </div>
   );
 }
